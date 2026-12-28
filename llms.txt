@@ -1,0 +1,24 @@
+# KelvinERP
+
+> KelvinERP is a modular ERP for Singapore SMEs: quotations, sales orders, SGD invoicing, an isolated database and local support. From SGD 149 a month.
+
+Website: https://kelvinerp.com/
+
+## What is KelvinERP?
+KelvinERP is a modular cloud ERP (business management system) for Singapore SMEs. It covers quotations, sales orders and invoicing in SGD, and is set up and supported by Vision Parfaite Pte Ltd.
+
+## Who is KelvinERP for?
+Solo founders and micro-enterprises moving off spreadsheets, SMEs that need several staff with different roles, and multi-outlet operators that need custom formats or workflows.
+
+## How much does KelvinERP cost?
+Starter is SGD 149 per month and Growth is SGD 299 per month. Custom is priced according to scope.
+
+## Is my company data kept separate?
+Yes. Each client has its own site and database, hosted in Singapore, with daily automated backups.
+
+## How do I get started?
+Contact Kelvin Lim by phone or WhatsApp on 9338 8999, or email support@kelvinerp.com, to book a 30-minute walkthrough.
+
+## Contact
+Kelvin Lim, +65 9338 8999, https://wa.me/6593388999, support@kelvinerp.com
+Vision Parfaite Pte Ltd (UEN 202330898M), 66 Farrer Road, Singapore 268849
